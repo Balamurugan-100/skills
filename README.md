@@ -26,6 +26,7 @@ Personal collection of agent skills and standing guidelines (`AGENTS.md`) for Co
 | [build-with-me](build-with-me/SKILL.md) | Manual-only mentored mode: one approved logical edit at a time |
 | [codebase-design](codebase-design/SKILL.md) | Vocabulary and principles for designing deep modules |
 | [diagnosing-bugs](diagnosing-bugs/SKILL.md) | Structured diagnosis loop for hard bugs and performance regressions |
+| [ponytail](ponytail/SKILL.md) | Opt-in lazy senior dev mode: smallest complete change and one-read reply |
 | [pr-learning-walkthrough](pr-learning-walkthrough/SKILL.md) | Interactive walkthrough of agent-written changes before a PR |
 | [skill-gap-discovery](skill-gap-discovery/SKILL.md) | Spot recurring domain gaps and suggest candidate skills |
 | [spec-driven-implementation](spec-driven-implementation/SKILL.md) | Write and maintain `PRODUCT.md` and `TECH.md` for large features |
